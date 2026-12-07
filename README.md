@@ -1,18 +1,39 @@
-# fs25-orbis-mods
+# CLAAS ORBIS 10500 & 12000 für den LS25
 
-Inoffizielles, privates Hobbyprojekt für den Landwirtschafts-Simulator 25: Maisgebisse ORBIS 10500 (14 Reihen) und ORBIS 12000 (16 Reihen). Nicht von CLAAS oder GIANTS Software erstellt, unterstützt oder geprüft. Alle Marken gehören ihren Inhabern.
+*Mod for Farming Simulator*: inoffizielles, privates Hobbyprojekt
 
-**Dieses Repository enthält keine Mods, Modelle oder Texturen und keinen Download.**
+## Über das Projekt
+Zwei große Maisgebisse für den Landwirtschafts-Simulator 25, entwickelt
+auf Basis des ORBIS 750.
 
-## Stand: in Arbeit, nicht abgenommen
+## Modelle
 
-Kein Qualitätskriterium ist bisher erfüllt. Im Spiel wurde noch nicht systematisch getestet.
+| Modell      | Reihen | Arbeitsbreite | Ziel Transportbreite |
+|-------------|--------|---------------|----------------------|
+| ORBIS 10500 | 14     | 10,5 m        | 3,30 m               |
+| ORBIS 12000 | 16     | 12,0 m        | 3,30 m               |
 
-Offene Punkte:
+## Geplante Funktionen
+- Haupt- und Nebenfarbe getrennt wählbar
+- Klappung für den Straßentransport
+- Bewegliche Schutzbügel und Abdeckungen
 
-* 10500: Die Klappung ist ein eigener Entwurf, nicht die Originalmechanik.
-* 10500: Gelenke und Zylinder an den neuen Achsen fehlen, Schnittkanten sind offen.
-* 10500: Es gibt noch Durchdringungen und ein loses Teil in Transportstellung.
-* 10500: Die Endlage der Trommeln weicht vom Referenzvideo ab.
-* 12000: Die Klappung ist noch ein alter, nicht freigegebener Zwischenstand.
-* Beide: Seitentücher fehlen, der Schutz ist vereinfacht.
+## Entwicklungsstand
+**In Arbeit, noch nicht spielreif.**
+
+- [ ] 10500 funktioniert vollständig im Spiel
+- [ ] Klappung 10500 ohne Durchdringungen, mit Gelenken und Zylindern
+- [ ] Klappung 12000 überarbeitet
+- [ ] Seitentücher und Schutz vollständig
+- [ ] Test im Spiel bestanden
+
+## Download
+Derzeit gibt es keinen Download.
+
+## Fehler melden
+Bitte über den Reiter **Issues**, mit Modell, Beschreibung und Screenshot.
+
+## Rechtliches
+Dieses Projekt wurde nicht von CLAAS oder GIANTS Software erstellt,
+unterstützt oder geprüft. Alle Marken und Inhalte gehören ihren
+jeweiligen Inhabern.
