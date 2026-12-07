@@ -1,0 +1,18 @@
+# Keine Spiel- oder Fremdinhalte einchecken
+*.zip
+*.i3d
+*.shapes
+*.dds
+*.png
+*.jpg
+*.xml
+*.ogg
+build/
+release/
+renders/
+referenz/
+orbis_750/
+textures/
+log*.txt
+.DS_Store
+__pycache__/
